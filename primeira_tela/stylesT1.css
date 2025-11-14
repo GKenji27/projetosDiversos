@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Changa One", sans-serif;
+}
+
+.header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(63, 0, 0);
+  height: 80xp;
+}
+
+.header h1{
+  color: #ffc400;
+  font-size: 50px;
+  font-style: italic;
+  font-weight: normal;
+}
+
+.hero{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background: rgb(63, 0, 0);
+}
+
+.box-img{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 35%;
+  background-color: darkred;
+  box-shadow: rgb(63, 0, 0) 0px 80px 80px 90px inset;
+}
+
+.box-txt{
+  display: flex;
+  flex-flow: row wrap;
+  width: 35%;
+  color: white;
+  
+}
