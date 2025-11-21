@@ -13,7 +13,7 @@
   justify-content: center;
   align-items: center;
   background: rgb(63, 0, 0);
-  height: 80xp;
+  height: 80px;
 }
 
 .header h1{
@@ -38,6 +38,7 @@
   width: 35%;
   background-color: darkred;
   box-shadow: rgb(63, 0, 0) 0px 80px 80px 90px inset;
+  border-color: azure;
 }
 
 .box-txt{
@@ -47,3 +48,4 @@
   color: white;
   
 }
+
